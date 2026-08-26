@@ -1,0 +1,17 @@
+dataset: iemocap4
+task: 4way
+epochs: 80
+proj_dim: 256
+hidden_dim: 512
+dropout: 0.3
+learning_rate: 5.0e-5
+weight_decay: 0.005
+folds: [1, 2, 3, 4, 5]
+seeds: [1111, 1112, 1113]
+train_missing_rates: [0.7, 0.8, 0.9]
+eval_missing_rates: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+train_mask_policy: single_or_full
+eval_mask_policy: bernoulli
+output: learned
+ablate_condition: true
+prediction_ensemble: false

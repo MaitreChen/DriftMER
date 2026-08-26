@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftmer"
+version = "1.0.0"
+description = "One-step latent drifting for multimodal emotion recognition with missing modalities"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MaitreChen"}]
+dependencies = [
+  "numpy==1.26.4",
+  "psutil==5.9.8",
+  "scikit-learn==1.5.2",
+  "torch==2.2.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["driftmer*"]

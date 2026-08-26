@@ -1,0 +1,14 @@
+name: driftmer
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.2.2
+  - pytorch-cuda=12.1
+  - numpy=1.26.4
+  - scikit-learn=1.5.2
+  - psutil=5.9.8
+  - pyyaml=6.0.2
+  - pip
