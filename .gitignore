@@ -13,9 +13,9 @@ logs/
 outputs/
 checkpoints/
 saved_models/
-data/
-datasets/
-features/
+/data/
+/datasets/
+/features/
 *.pt
 *.pth
 *.ckpt
